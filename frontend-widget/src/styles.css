@@ -1,0 +1,72 @@
+.psych-rag-widget {
+  border: 1px solid #d7dee8;
+  border-radius: 8px;
+  color: #172033;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  max-width: 720px;
+  padding: 16px;
+}
+
+.psych-rag-form {
+  display: grid;
+  gap: 10px;
+}
+
+.psych-rag-form textarea {
+  border: 1px solid #bdc7d5;
+  border-radius: 6px;
+  font: inherit;
+  min-height: 96px;
+  padding: 10px;
+  resize: vertical;
+}
+
+.psych-rag-controls {
+  display: grid;
+  gap: 8px;
+  grid-template-columns: 1fr auto;
+}
+
+.psych-rag-controls input {
+  border: 1px solid #bdc7d5;
+  border-radius: 6px;
+  font: inherit;
+  padding: 9px 10px;
+}
+
+.psych-rag-controls button {
+  background: #22577a;
+  border: 0;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  font: inherit;
+  padding: 9px 16px;
+}
+
+.psych-rag-controls button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.psych-rag-answer {
+  border-top: 1px solid #d7dee8;
+  line-height: 1.55;
+  margin-top: 14px;
+  padding-top: 14px;
+}
+
+.psych-rag-notice,
+.psych-rag-citations,
+.psych-rag-error {
+  color: #5b667a;
+  font-size: 0.9rem;
+}
+
+.psych-rag-error {
+  margin-top: 10px;
+}
+
+.psych-rag-text {
+  white-space: pre-wrap;
+}

@@ -1,0 +1,14 @@
+{
+  "model_id": "unsloth/Qwen2.5-7B-Instruct-bnb-4bit",
+  "dataset_path": "merged_cleaned_dataset_Q&A.jsonl",
+  "output_dir": "outputs/qwen2_5_7b_psychology_lora",
+  "max_seq_length": 1536,
+  "per_device_train_batch_size": 1,
+  "gradient_accumulation_steps": 8,
+  "learning_rate": 0.0002,
+  "num_train_epochs": 3,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "seed": 3407
+}
